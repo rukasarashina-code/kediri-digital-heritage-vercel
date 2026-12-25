@@ -1,1 +1,0 @@
-# kediri-digital-heritage-vercel
